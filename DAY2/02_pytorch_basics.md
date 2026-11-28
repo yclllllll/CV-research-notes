@@ -40,4 +40,8 @@ plt.imshow(img_arr)
 ```
 ### 🚀 实操中遇到的细节问题
 
-numpy 版本太低了被 Matplotlib 嫌弃，，，这时候要善用终端来更新 `pip install --upgrade numpy`，之后 `Restart Kernel` 重启一下。还有就是插入猫图片的时候要看清存在哪个位置了吧，图片和代码文件到底是不是在同一个文件夹里。
+- numpy 版本太低了被 Matplotlib 嫌弃，，，这时候要善用终端来更新 `pip install --upgrade numpy`，之后 `Restart Kernel` 重启一下。还有就是插入猫图片的时候要看清存在哪个位置了吧，图片和代码文件到底是不是在同一个文件夹里。
+
+- 图片转数组后为只读，必须要.copy()一份才可以修改通道值^^
+
+- 还有，不要在Python代码后面加分号了
