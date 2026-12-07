@@ -1,5 +1,5 @@
 # CIFAR-10 数据集（约 163MB，超过 GitHub 单文件 100MB 上限，不入库）
-DAY3/data/
+03_CNN_Classification_CIFAR10/data/
 
 # Python / Jupyter 杂项
 __pycache__/
