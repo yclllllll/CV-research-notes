@@ -2,7 +2,8 @@
 
 > 这是一个记录CV科研学习过程的仓库。
 
-> 目前主要记录了Python数组与矩阵基础代码、PyTorch处理图像的基础操作，大部分代码来自https://github.com/WengLean/hands-on-research-tutorial/blob/main/chapters/chapter3/README.md，本人对教程中的代码进行重写与添加注释，并借助B站资源《计算机视觉与深度学习-北京邮电大学-鲁鹏》助于理解，以便于后期理解学习。
+> 目前主要记录了Python数组与矩阵基础代码、PyTorch处理图像的基础操作，大部分代码来自https://github.com/WengLean/hands-on-research-tutorial/blob/main/chapters/chapter3/README.md
+> 本人对教程中的代码进行重写与添加注释，并借助B站资源《计算机视觉与深度学习-北京邮电大学-鲁鹏》助于理解，以便于后期理解学习。
 
 > 仓库维护者：[ycllllllll]
 
